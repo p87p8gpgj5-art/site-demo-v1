@@ -3,7 +3,7 @@ body {
   max-width: 700px;
   margin: 0 auto;
   padding: 20px;
-  background-color: #d89b62;
+  background-color: #ff8383;
 }
  
 header {
@@ -17,7 +17,7 @@ header {
  
 nav a {
   text-decoration: none;
-  background: #ff5722;
+  background: #ff8019;
   color: white;
   padding: 8px 14px;
   border-radius: 5px;
